@@ -1,0 +1,7 @@
+name: ci-check
+on: workflow_dispatch
+jobs:
+  hello:
+    runs-on: macos-15
+    steps:
+      - run: uname -a && sw_vers && xcodebuild -version
