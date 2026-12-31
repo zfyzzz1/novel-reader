@@ -113,24 +113,18 @@ final class MainFlowTests: XCTestCase {
         let themeBtn = app.buttons.matching(NSPredicate(format: "label BEGINSWITH '背景'")).firstMatch
         step("菜单按钮「背景·…」exists=\(themeBtn.exists) label=\(themeBtn.exists ? themeBtn.label : "-")")
 
-        // ---------- 6. 打开目录并跳到第 6 章 ----------
+        // ---------- 6. 打开目录并跳章 ----------
+        // 注意：目录页有 2349 章，XCUITest 对整张表做元素查询会超时（卡在获取快照），
+        // 所以这里只截图，然后用坐标点击第 7 行（第六节）来跳章。
         let catalog = app.buttons["目录"]
         if catalog.waitForExistence(timeout: 5) {
             catalog.tap()
             sleep(3)
             snap("07_目录")
-            let cells = app.tables.cells
-            step("目录页 cell 数量=\(cells.count)")
-            if cells.count > 5 {
-                let target = cells.element(boundBy: 5)
-                step("点目录第 6 个 cell：\(target.staticTexts.firstMatch.label)")
-                target.tap()
-                sleep(3)
-                snap("08_目录跳转后")
-            } else {
-                step("!! 目录 cell 太少")
-                dumpTree("catalog")
-            }
+            app.coordinate(withNormalizedOffset: CGVector(dx: 0.4, dy: 0.49)).tap()
+            sleep(3)
+            snap("08_目录跳转后")
+            step("已按坐标点击目录第 7 行（应为「第六节」）")
         } else {
             step("!! 没找到「目录」按钮")
             dumpTree("reader")
@@ -197,7 +191,7 @@ final class MainFlowTests: XCTestCase {
         // ---------- 10. 打开插图版 ----------
         if bookB.exists {
             bookB.tap()
-            sleep(5)
+            sleep(8)
             snap("16_插图版_打开")
             for i in 1...3 {
                 right.tap()
@@ -207,18 +201,15 @@ final class MainFlowTests: XCTestCase {
             center.tap()
             sleep(1)
             snap("18_插图版_菜单")
-            // 插图版里打开目录看看
+            // 插图版里打开目录看看（同样用坐标点行，避免整表查询超时）
             let cat2 = app.buttons["目录"]
             if cat2.exists {
                 cat2.tap()
-                sleep(2)
+                sleep(3)
                 snap("19_插图版_目录")
-                let cells2 = app.tables.cells
-                if cells2.count > 2 {
-                    cells2.element(boundBy: 2).tap()
-                    sleep(2)
-                    snap("20_插图版_目录跳转")
-                }
+                app.coordinate(withNormalizedOffset: CGVector(dx: 0.4, dy: 0.49)).tap()
+                sleep(3)
+                snap("20_插图版_目录跳转")
             }
         } else {
             step("!! 没找到《蛊真人（插图版）》")

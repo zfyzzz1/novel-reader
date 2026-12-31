@@ -1,0 +1,636 @@
+Command line invocation:
+    /Applications/Xcode_16.4.app/Contents/Developer/usr/bin/xcodebuild test -project uitests/SimHarness.xcodeproj -scheme SimHarness -destination "platform=iOS Simulator,id=7B9F7405-0ACD-4A63-89CE-806E7420E17C" -derivedDataPath uitests/DerivedData -resultBundlePath uitests/Result.xcresult
+
+Writing result bundle at path:
+	/Users/runner/work/novel-reader/novel-reader/uitests/Result.xcresult
+
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:iOS Simulator, arch:arm64, id:7B9F7405-0ACD-4A63-89CE-806E7420E17C, OS:26.2, name:SimTest }
+{ platform:iOS Simulator, arch:x86_64, id:7B9F7405-0ACD-4A63-89CE-806E7420E17C, OS:26.2, name:SimTest }
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (2 targets)
+    Target 'SimUITests' in project 'SimHarness'
+        ➜ Explicit dependency on target 'HostApp' in project 'SimHarness'
+    Target 'HostApp' in project 'SimHarness' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ExecuteExternalTool /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc --version
+
+ExecuteExternalTool /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -isysroot /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -version_details
+
+Build description signature: dc9f7645b3b2477ef9da7c18579a159d
+Build description path: /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/XCBuildData/dc9f7645b3b2477ef9da7c18579a159d.xcbuilddata
+ClangStatCache /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/SDKStatCaches.noindex/iphonesimulator18.5-22F76-96ae0914227b19deccb34b33ba7b5dea.sdkstatcache
+    cd /Users/runner/work/novel-reader/novel-reader/uitests/SimHarness.xcodeproj
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk -o /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/SDKStatCaches.noindex/iphonesimulator18.5-22F76-96ae0914227b19deccb34b33ba7b5dea.sdkstatcache
+
+CreateBuildDirectory /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products
+    cd /Users/runner/work/novel-reader/novel-reader/uitests/SimHarness.xcodeproj
+    builtin-create-build-directory /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products
+
+CreateBuildDirectory /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex
+    cd /Users/runner/work/novel-reader/novel-reader/uitests/SimHarness.xcodeproj
+    builtin-create-build-directory /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex
+
+CreateBuildDirectory /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator
+    cd /Users/runner/work/novel-reader/novel-reader/uitests/SimHarness.xcodeproj
+    builtin-create-build-directory /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator
+
+WriteAuxiliaryFile /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimHarness-a8e31fb7265e5852dcce246e9097b605-VFS-iphonesimulator/all-product-headers.yaml
+    cd /Users/runner/work/novel-reader/novel-reader/uitests/SimHarness.xcodeproj
+    write-file /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimHarness-a8e31fb7265e5852dcce246e9097b605-VFS-iphonesimulator/all-product-headers.yaml
+
+CreateBuildDirectory /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator
+    cd /Users/runner/work/novel-reader/novel-reader/uitests/SimHarness.xcodeproj
+    builtin-create-build-directory /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator
+
+WriteAuxiliaryFile /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/SimUITests.hmap (in target 'SimUITests' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    write-file /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/SimUITests.hmap
+
+WriteAuxiliaryFile /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/empty-SimUITests.plist (in target 'SimUITests' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    write-file /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/empty-SimUITests.plist
+
+WriteAuxiliaryFile /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/SimUITests.DependencyStaticMetadataFileList (in target 'SimUITests' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    write-file /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/SimUITests.DependencyStaticMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/SimUITests.DependencyMetadataFileList (in target 'SimUITests' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    write-file /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/SimUITests.DependencyMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/SimUITests-project-headers.hmap (in target 'SimUITests' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    write-file /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/SimUITests-project-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/SimUITests-own-target-headers.hmap (in target 'SimUITests' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    write-file /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/SimUITests-own-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/SimUITests-generated-files.hmap (in target 'SimUITests' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    write-file /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/SimUITests-generated-files.hmap
+
+WriteAuxiliaryFile /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/SimUITests-all-target-headers.hmap (in target 'SimUITests' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    write-file /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/SimUITests-all-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/SimUITests-all-non-framework-target-headers.hmap (in target 'SimUITests' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    write-file /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/SimUITests-all-non-framework-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/ProductTypeInfoPlistAdditions.plist (in target 'SimUITests' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    write-file /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/ProductTypeInfoPlistAdditions.plist
+
+WriteAuxiliaryFile /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/Objects-normal/arm64/SimUITests_const_extract_protocols.json (in target 'SimUITests' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    write-file /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/Objects-normal/arm64/SimUITests_const_extract_protocols.json
+
+WriteAuxiliaryFile /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/Objects-normal/arm64/SimUITests.SwiftFileList (in target 'SimUITests' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    write-file /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/Objects-normal/arm64/SimUITests.SwiftFileList
+
+WriteAuxiliaryFile /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/Objects-normal/arm64/SimUITests.SwiftConstValuesFileList (in target 'SimUITests' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    write-file /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/Objects-normal/arm64/SimUITests.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/Objects-normal/arm64/SimUITests.LinkFileList (in target 'SimUITests' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    write-file /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/Objects-normal/arm64/SimUITests.LinkFileList
+
+WriteAuxiliaryFile /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/Objects-normal/arm64/SimUITests-OutputFileMap.json (in target 'SimUITests' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    write-file /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/Objects-normal/arm64/SimUITests-OutputFileMap.json
+
+WriteAuxiliaryFile /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/DerivedSources/Entitlements-Simulated.plist (in target 'SimUITests' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    write-file /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/DerivedSources/Entitlements-Simulated.plist
+
+WriteAuxiliaryFile /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/empty-HostApp.plist (in target 'HostApp' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    write-file /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/empty-HostApp.plist
+
+WriteAuxiliaryFile /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/Objects-normal/arm64/HostApp_const_extract_protocols.json (in target 'HostApp' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    write-file /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/Objects-normal/arm64/HostApp_const_extract_protocols.json
+
+WriteAuxiliaryFile /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/Objects-normal/arm64/HostApp.SwiftFileList (in target 'HostApp' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    write-file /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/Objects-normal/arm64/HostApp.SwiftFileList
+
+WriteAuxiliaryFile /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/Objects-normal/arm64/HostApp.SwiftConstValuesFileList (in target 'HostApp' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    write-file /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/Objects-normal/arm64/HostApp.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/Objects-normal/arm64/HostApp.LinkFileList (in target 'HostApp' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    write-file /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/Objects-normal/arm64/HostApp.LinkFileList
+
+WriteAuxiliaryFile /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/Objects-normal/arm64/HostApp-OutputFileMap.json (in target 'HostApp' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    write-file /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/Objects-normal/arm64/HostApp-OutputFileMap.json
+
+WriteAuxiliaryFile /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/HostApp.hmap (in target 'HostApp' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    write-file /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/HostApp.hmap
+
+WriteAuxiliaryFile /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/HostApp.DependencyStaticMetadataFileList (in target 'HostApp' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    write-file /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/HostApp.DependencyStaticMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/HostApp.DependencyMetadataFileList (in target 'HostApp' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    write-file /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/HostApp.DependencyMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/HostApp-project-headers.hmap (in target 'HostApp' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    write-file /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/HostApp-project-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/HostApp-own-target-headers.hmap (in target 'HostApp' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    write-file /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/HostApp-own-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/HostApp-generated-files.hmap (in target 'HostApp' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    write-file /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/HostApp-generated-files.hmap
+
+WriteAuxiliaryFile /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/HostApp-all-target-headers.hmap (in target 'HostApp' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    write-file /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/HostApp-all-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/HostApp-all-non-framework-target-headers.hmap (in target 'HostApp' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    write-file /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/HostApp-all-non-framework-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/HostApp-DebugDylibPath-normal-arm64.txt (in target 'HostApp' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    write-file /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/HostApp-DebugDylibPath-normal-arm64.txt
+
+WriteAuxiliaryFile /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/HostApp-DebugDylibInstallName-normal-arm64.txt (in target 'HostApp' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    write-file /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/HostApp-DebugDylibInstallName-normal-arm64.txt
+
+WriteAuxiliaryFile /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/DerivedSources/Entitlements-Simulated.plist (in target 'HostApp' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    write-file /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/DerivedSources/Entitlements-Simulated.plist
+
+MkDir /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/SimUITests-Runner.app/PlugIns/SimUITests.xctest (in target 'SimUITests' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    /bin/mkdir -p /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/SimUITests-Runner.app/PlugIns/SimUITests.xctest
+
+MkDir /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/HostApp.app (in target 'HostApp' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    /bin/mkdir -p /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/HostApp.app
+
+ProcessProductPackaging "" /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/HostApp.app-Simulated.xcent (in target 'HostApp' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    
+    Entitlements:
+    
+    {
+    "application-identifier" = "FAKETEAMID.com.zfy.simharness.host";
+}
+    
+    builtin-productPackagingUtility -entitlements -format xml -o /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/HostApp.app-Simulated.xcent
+
+ProcessProductPackagingDER /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/HostApp.app-Simulated.xcent /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/HostApp.app-Simulated.xcent.der (in target 'HostApp' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    /usr/bin/derq query -f xml -i /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/HostApp.app-Simulated.xcent -o /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/HostApp.app-Simulated.xcent.der --raw
+
+Ld /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/HostApp.app/__preview.dylib normal (in target 'HostApp' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios15.0-simulator -dynamiclib -isysroot /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk -O0 -L/Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator -F/Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator -install_name @rpath/HostApp.debug.dylib -dead_strip -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/Objects-normal/arm64/HostApp_dependency_info.dat -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __entitlements -Xlinker /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/HostApp.app-Simulated.xcent -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __ents_der -Xlinker /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/HostApp.app-Simulated.xcent.der -Xlinker -no_adhoc_codesign -o /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/HostApp.app/__preview.dylib
+
+ProcessInfoPlistFile /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/HostApp.app/Info.plist /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/empty-HostApp.plist (in target 'HostApp' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    builtin-infoPlistUtility /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/empty-HostApp.plist -producttype com.apple.product-type.application -genpkginfo /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/HostApp.app/PkgInfo -expandbuildsettings -format binary -platform iphonesimulator -o /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/HostApp.app/Info.plist
+
+SwiftDriver HostApp normal arm64 com.apple.xcode.tools.swift.compiler (in target 'HostApp' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    builtin-SwiftDriver -- /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name HostApp -Onone -enforce-exclusivity\=checked @/Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/Objects-normal/arm64/HostApp.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk -target arm64-apple-ios15.0-simulator -g -module-cache-path /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Index.noindex/DataStore -swift-version 5 -I /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator -F /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator -parse-as-library -c -j5 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/SDKStatCaches.noindex/iphonesimulator18.5-22F76-96ae0914227b19deccb34b33ba7b5dea.sdkstatcache -output-file-map /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/Objects-normal/arm64/HostApp-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/Objects-normal/arm64/HostApp.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/Objects-normal/arm64/HostApp_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/HostApp-generated-files.hmap -Xcc -I/Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/HostApp-own-target-headers.hmap -Xcc -I/Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/HostApp-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/HostApp-project-headers.hmap -Xcc -I/Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/Objects-normal/arm64/HostApp-Swift.h -working-directory /Users/runner/work/novel-reader/novel-reader/uitests -experimental-emit-module-separately -disable-cmo
+
+SwiftEmitModule normal arm64 Emitting\ module\ for\ HostApp (in target 'HostApp' from project 'SimHarness')
+
+SwiftCompile normal arm64 /Users/runner/work/novel-reader/novel-reader/uitests/HostApp/App.swift (in target 'HostApp' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    
+
+SwiftCompile normal arm64 Compiling\ App.swift /Users/runner/work/novel-reader/novel-reader/uitests/HostApp/App.swift (in target 'HostApp' from project 'SimHarness')
+SwiftCompile normal arm64 /Users/runner/work/novel-reader/novel-reader/uitests/HostApp/App.swift (in target 'HostApp' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    
+
+SwiftDriverJobDiscovery normal arm64 Emitting module for HostApp (in target 'HostApp' from project 'SimHarness')
+
+SwiftDriver\ Compilation\ Requirements HostApp normal arm64 com.apple.xcode.tools.swift.compiler (in target 'HostApp' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name HostApp -Onone -enforce-exclusivity\=checked @/Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/Objects-normal/arm64/HostApp.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk -target arm64-apple-ios15.0-simulator -g -module-cache-path /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Index.noindex/DataStore -swift-version 5 -I /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator -F /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator -parse-as-library -c -j5 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/SDKStatCaches.noindex/iphonesimulator18.5-22F76-96ae0914227b19deccb34b33ba7b5dea.sdkstatcache -output-file-map /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/Objects-normal/arm64/HostApp-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/Objects-normal/arm64/HostApp.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/Objects-normal/arm64/HostApp_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/HostApp-generated-files.hmap -Xcc -I/Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/HostApp-own-target-headers.hmap -Xcc -I/Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/HostApp-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/HostApp-project-headers.hmap -Xcc -I/Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/Objects-normal/arm64/HostApp-Swift.h -working-directory /Users/runner/work/novel-reader/novel-reader/uitests -experimental-emit-module-separately -disable-cmo
+
+SwiftMergeGeneratedHeaders /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/DerivedSources/HostApp-Swift.h /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/Objects-normal/arm64/HostApp-Swift.h (in target 'HostApp' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    builtin-swiftHeaderTool -arch arm64 /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/Objects-normal/arm64/HostApp-Swift.h -o /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/DerivedSources/HostApp-Swift.h
+
+Copy /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/HostApp.swiftmodule/arm64-apple-ios-simulator.swiftdoc /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/Objects-normal/arm64/HostApp.swiftdoc (in target 'HostApp' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/Objects-normal/arm64/HostApp.swiftdoc /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/HostApp.swiftmodule/arm64-apple-ios-simulator.swiftdoc
+
+Copy /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/HostApp.swiftmodule/arm64-apple-ios-simulator.abi.json /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/Objects-normal/arm64/HostApp.abi.json (in target 'HostApp' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/Objects-normal/arm64/HostApp.abi.json /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/HostApp.swiftmodule/arm64-apple-ios-simulator.abi.json
+
+Copy /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/HostApp.swiftmodule/arm64-apple-ios-simulator.swiftmodule /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/Objects-normal/arm64/HostApp.swiftmodule (in target 'HostApp' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/Objects-normal/arm64/HostApp.swiftmodule /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/HostApp.swiftmodule/arm64-apple-ios-simulator.swiftmodule
+
+Copy /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/HostApp.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/Objects-normal/arm64/HostApp.swiftsourceinfo (in target 'HostApp' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/Objects-normal/arm64/HostApp.swiftsourceinfo /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/HostApp.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo
+
+ProcessProductPackaging "" /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/SimUITests.xctest-Simulated.xcent (in target 'SimUITests' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    
+    Entitlements:
+    
+    {
+    "application-identifier" = "FAKETEAMID.com.zfy.simharness.uitests.xctrunner";
+    "keychain-access-groups" =     (
+        "FAKETEAMID.com.zfy.simharness.uitests.xctrunner"
+    );
+}
+    
+    builtin-productPackagingUtility -entitlements -format xml -o /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/SimUITests.xctest-Simulated.xcent
+
+ProcessProductPackagingDER /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/SimUITests.xctest-Simulated.xcent /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/SimUITests.xctest-Simulated.xcent.der (in target 'SimUITests' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    /usr/bin/derq query -f xml -i /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/SimUITests.xctest-Simulated.xcent -o /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/SimUITests.xctest-Simulated.xcent.der --raw
+
+SwiftDriver SimUITests normal arm64 com.apple.xcode.tools.swift.compiler (in target 'SimUITests' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    builtin-SwiftDriver -- /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name SimUITests -Onone -enforce-exclusivity\=checked @/Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/Objects-normal/arm64/SimUITests.SwiftFileList -DDEBUG -module-alias Testing\=_Testing_Unavailable -plugin-path /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk -target arm64-apple-ios15.0-simulator -g -module-cache-path /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Index.noindex/DataStore -swift-version 5 -I /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator -I /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator -F /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk/Developer/Library/Frameworks -parse-as-library -c -j5 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/SDKStatCaches.noindex/iphonesimulator18.5-22F76-96ae0914227b19deccb34b33ba7b5dea.sdkstatcache -output-file-map /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/Objects-normal/arm64/SimUITests-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/Objects-normal/arm64/SimUITests.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/Objects-normal/arm64/SimUITests_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/SimUITests-generated-files.hmap -Xcc -I/Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/SimUITests-own-target-headers.hmap -Xcc -I/Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/SimUITests-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/SimUITests-project-headers.hmap -Xcc -I/Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/Objects-normal/arm64/SimUITests-Swift.h -working-directory /Users/runner/work/novel-reader/novel-reader/uitests -experimental-emit-module-separately -disable-cmo
+
+SwiftCompile normal arm64 Compiling\ MainFlowTests.swift /Users/runner/work/novel-reader/novel-reader/uitests/SimUITests/MainFlowTests.swift (in target 'SimUITests' from project 'SimHarness')
+SwiftCompile normal arm64 /Users/runner/work/novel-reader/novel-reader/uitests/SimUITests/MainFlowTests.swift (in target 'SimUITests' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    
+
+SwiftEmitModule normal arm64 Emitting\ module\ for\ SimUITests (in target 'SimUITests' from project 'SimHarness')
+
+SwiftCompile normal arm64 /Users/runner/work/novel-reader/novel-reader/uitests/SimUITests/MainFlowTests.swift (in target 'SimUITests' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    
+
+SwiftDriverJobDiscovery normal arm64 Compiling App.swift (in target 'HostApp' from project 'SimHarness')
+
+SwiftDriver\ Compilation HostApp normal arm64 com.apple.xcode.tools.swift.compiler (in target 'HostApp' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    builtin-Swift-Compilation -- /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name HostApp -Onone -enforce-exclusivity\=checked @/Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/Objects-normal/arm64/HostApp.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk -target arm64-apple-ios15.0-simulator -g -module-cache-path /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Index.noindex/DataStore -swift-version 5 -I /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator -F /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator -parse-as-library -c -j5 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/SDKStatCaches.noindex/iphonesimulator18.5-22F76-96ae0914227b19deccb34b33ba7b5dea.sdkstatcache -output-file-map /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/Objects-normal/arm64/HostApp-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/Objects-normal/arm64/HostApp.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/Objects-normal/arm64/HostApp_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/HostApp-generated-files.hmap -Xcc -I/Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/HostApp-own-target-headers.hmap -Xcc -I/Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/HostApp-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/HostApp-project-headers.hmap -Xcc -I/Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/Objects-normal/arm64/HostApp-Swift.h -working-directory /Users/runner/work/novel-reader/novel-reader/uitests -experimental-emit-module-separately -disable-cmo
+
+Ld /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/HostApp.app/HostApp.debug.dylib normal (in target 'HostApp' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios15.0-simulator -dynamiclib -isysroot /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk -O0 -L/Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -L/Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator -F/Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -F/Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator -filelist /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/Objects-normal/arm64/HostApp.LinkFileList -install_name @rpath/HostApp.debug.dylib -Xlinker -rpath -Xlinker @executable_path/Frameworks -dead_strip -Xlinker -object_path_lto -Xlinker /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/Objects-normal/arm64/HostApp_lto.o -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/Objects-normal/arm64/HostApp_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphonesimulator -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/Objects-normal/arm64/HostApp.swiftmodule -Xlinker -alias -Xlinker _main -Xlinker ___debug_main_executable_dylib_entry_point -Xlinker -no_adhoc_codesign -o /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/HostApp.app/HostApp.debug.dylib
+
+ConstructStubExecutorLinkFileList /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/HostApp-ExecutorLinkFileList-normal-arm64.txt (in target 'HostApp' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    construct-stub-executor-link-file-list /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/HostApp.app/HostApp.debug.dylib /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor_no_swift_entry_point.a /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor.a --output /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/HostApp-ExecutorLinkFileList-normal-arm64.txt
+note: Using stub executor library with Swift entry point. (in target 'HostApp' from project 'SimHarness')
+
+Ld /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/HostApp.app/HostApp normal (in target 'HostApp' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios15.0-simulator -isysroot /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk -O0 -L/Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator -F/Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator -Xlinker -rpath -Xlinker @executable_path -Xlinker -rpath -Xlinker @executable_path/Frameworks -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -e ___debug_blank_executor_main -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_dylib -Xlinker /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/HostApp-DebugDylibPath-normal-arm64.txt -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_instlnm -Xlinker /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/HostApp-DebugDylibInstallName-normal-arm64.txt -Xlinker -filelist -Xlinker /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/HostApp-ExecutorLinkFileList-normal-arm64.txt -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __entitlements -Xlinker /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/HostApp.app-Simulated.xcent -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __ents_der -Xlinker /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/HostApp.app-Simulated.xcent.der /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/HostApp.app/HostApp.debug.dylib -Xlinker -no_adhoc_codesign -o /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/HostApp.app/HostApp
+
+ExtractAppIntentsMetadata (in target 'HostApp' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --module-name HostApp --sdk-root /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk --xcode-version 16F6 --platform-family iOS --deployment-target 15.0 --bundle-identifier com.zfy.simharness.host --output /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/HostApp.app --target-triple arm64-apple-ios15.0-simulator --binary-file /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/HostApp.app/HostApp --dependency-file /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/Objects-normal/arm64/HostApp_dependency_info.dat --stringsdata-file /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/Objects-normal/arm64/HostApp.SwiftFileList --metadata-file-list /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/HostApp.DependencyMetadataFileList --static-metadata-file-list /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/HostApp.DependencyStaticMetadataFileList --swift-const-vals-list /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/Objects-normal/arm64/HostApp.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
+2026-12-31 17:09:28.937 appintentsmetadataprocessor[15860:48674] Starting appintentsmetadataprocessor export
+2026-12-31 17:09:28.943 appintentsmetadataprocessor[15860:48674] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+
+CopySwiftLibs /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/HostApp.app (in target 'HostApp' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    builtin-swiftStdLibTool --copy --verbose --sign - --scan-executable /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/HostApp.app/HostApp.debug.dylib --scan-folder /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/HostApp.app/Frameworks --scan-folder /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/HostApp.app/PlugIns --scan-folder /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/HostApp.app/SystemExtensions --scan-folder /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/HostApp.app/Extensions --platform iphonesimulator --toolchain /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/HostApp.app/Frameworks --strip-bitcode --strip-bitcode-tool /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os
+
+AppIntentsSSUTraining (in target 'HostApp' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsnltrainingprocessor --infoplist-path /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/HostApp.app/Info.plist --temp-dir-path /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/ssu --bundle-id com.zfy.simharness.host --product-path /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/HostApp.app --extracted-metadata-path /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/HostApp.app/Metadata.appintents --metadata-file-list /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/HostApp.build/HostApp.DependencyMetadataFileList --archive-ssu-assets
+2026-12-31 17:09:28.964 appintentsnltrainingprocessor[15863:48688] Parsing options for appintentsnltrainingprocessor
+2026-12-31 17:09:28.966 appintentsnltrainingprocessor[15863:48688] No AppShortcuts found - Skipping.
+
+CodeSign /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/HostApp.app/HostApp.debug.dylib (in target 'HostApp' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --timestamp\=none --generate-entitlement-der /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/HostApp.app/HostApp.debug.dylib
+
+CodeSign /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/HostApp.app/__preview.dylib (in target 'HostApp' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --timestamp\=none --generate-entitlement-der /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/HostApp.app/__preview.dylib
+
+CodeSign /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/HostApp.app (in target 'HostApp' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --timestamp\=none --generate-entitlement-der /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/HostApp.app
+
+RegisterExecutionPolicyException /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/HostApp.app (in target 'HostApp' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    builtin-RegisterExecutionPolicyException /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/HostApp.app
+
+Validate /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/HostApp.app (in target 'HostApp' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    builtin-validationUtility /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/HostApp.app -infoplist-subpath Info.plist
+
+Touch /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/HostApp.app (in target 'HostApp' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    /usr/bin/touch -c /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/HostApp.app
+
+ProcessInfoPlistFile /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/SimUITests-Runner.app/PlugIns/SimUITests.xctest/Info.plist /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/empty-SimUITests.plist (in target 'SimUITests' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    builtin-infoPlistUtility /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/empty-SimUITests.plist -producttype com.apple.product-type.bundle.ui-testing -expandbuildsettings -format binary -platform iphonesimulator -additionalcontentfile /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/ProductTypeInfoPlistAdditions.plist -o /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/SimUITests-Runner.app/PlugIns/SimUITests.xctest/Info.plist
+
+SwiftDriverJobDiscovery normal arm64 Emitting module for SimUITests (in target 'SimUITests' from project 'SimHarness')
+
+SwiftDriver\ Compilation\ Requirements SimUITests normal arm64 com.apple.xcode.tools.swift.compiler (in target 'SimUITests' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name SimUITests -Onone -enforce-exclusivity\=checked @/Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/Objects-normal/arm64/SimUITests.SwiftFileList -DDEBUG -module-alias Testing\=_Testing_Unavailable -plugin-path /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk -target arm64-apple-ios15.0-simulator -g -module-cache-path /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Index.noindex/DataStore -swift-version 5 -I /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator -I /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator -F /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk/Developer/Library/Frameworks -parse-as-library -c -j5 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/SDKStatCaches.noindex/iphonesimulator18.5-22F76-96ae0914227b19deccb34b33ba7b5dea.sdkstatcache -output-file-map /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/Objects-normal/arm64/SimUITests-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/Objects-normal/arm64/SimUITests.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/Objects-normal/arm64/SimUITests_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/SimUITests-generated-files.hmap -Xcc -I/Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/SimUITests-own-target-headers.hmap -Xcc -I/Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/SimUITests-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/SimUITests-project-headers.hmap -Xcc -I/Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/Objects-normal/arm64/SimUITests-Swift.h -working-directory /Users/runner/work/novel-reader/novel-reader/uitests -experimental-emit-module-separately -disable-cmo
+
+SwiftMergeGeneratedHeaders /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/DerivedSources/SimUITests-Swift.h /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/Objects-normal/arm64/SimUITests-Swift.h (in target 'SimUITests' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    builtin-swiftHeaderTool -arch arm64 /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/Objects-normal/arm64/SimUITests-Swift.h -o /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/DerivedSources/SimUITests-Swift.h
+
+Copy /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/SimUITests.swiftmodule/arm64-apple-ios-simulator.abi.json /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/Objects-normal/arm64/SimUITests.abi.json (in target 'SimUITests' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/Objects-normal/arm64/SimUITests.abi.json /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/SimUITests.swiftmodule/arm64-apple-ios-simulator.abi.json
+
+Copy /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/SimUITests.swiftmodule/arm64-apple-ios-simulator.swiftmodule /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/Objects-normal/arm64/SimUITests.swiftmodule (in target 'SimUITests' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/Objects-normal/arm64/SimUITests.swiftmodule /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/SimUITests.swiftmodule/arm64-apple-ios-simulator.swiftmodule
+
+Copy /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/SimUITests.swiftmodule/arm64-apple-ios-simulator.swiftdoc /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/Objects-normal/arm64/SimUITests.swiftdoc (in target 'SimUITests' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/Objects-normal/arm64/SimUITests.swiftdoc /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/SimUITests.swiftmodule/arm64-apple-ios-simulator.swiftdoc
+
+Copy /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/SimUITests.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/Objects-normal/arm64/SimUITests.swiftsourceinfo (in target 'SimUITests' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/Objects-normal/arm64/SimUITests.swiftsourceinfo /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/SimUITests.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo
+
+SwiftDriverJobDiscovery normal arm64 Compiling MainFlowTests.swift (in target 'SimUITests' from project 'SimHarness')
+
+SwiftDriver\ Compilation SimUITests normal arm64 com.apple.xcode.tools.swift.compiler (in target 'SimUITests' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    builtin-Swift-Compilation -- /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name SimUITests -Onone -enforce-exclusivity\=checked @/Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/Objects-normal/arm64/SimUITests.SwiftFileList -DDEBUG -module-alias Testing\=_Testing_Unavailable -plugin-path /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk -target arm64-apple-ios15.0-simulator -g -module-cache-path /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Index.noindex/DataStore -swift-version 5 -I /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator -I /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator -F /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk/Developer/Library/Frameworks -parse-as-library -c -j5 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/SDKStatCaches.noindex/iphonesimulator18.5-22F76-96ae0914227b19deccb34b33ba7b5dea.sdkstatcache -output-file-map /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/Objects-normal/arm64/SimUITests-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/Objects-normal/arm64/SimUITests.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/Objects-normal/arm64/SimUITests_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/SimUITests-generated-files.hmap -Xcc -I/Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/SimUITests-own-target-headers.hmap -Xcc -I/Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/SimUITests-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/SimUITests-project-headers.hmap -Xcc -I/Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/Objects-normal/arm64/SimUITests-Swift.h -working-directory /Users/runner/work/novel-reader/novel-reader/uitests -experimental-emit-module-separately -disable-cmo
+
+Ld /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/SimUITests-Runner.app/PlugIns/SimUITests.xctest/SimUITests normal (in target 'SimUITests' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios15.0-simulator -bundle -isysroot /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk -O0 -L/Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -L/Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator -L/Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F/Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -F/Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator -iframework /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -iframework /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk/Developer/Library/Frameworks -filelist /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/Objects-normal/arm64/SimUITests.LinkFileList -Xlinker -rpath -Xlinker @loader_path/Frameworks -Xlinker -rpath -Xlinker @executable_path/Frameworks -dead_strip -Xlinker -object_path_lto -Xlinker /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/Objects-normal/arm64/SimUITests_lto.o -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/Objects-normal/arm64/SimUITests_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphonesimulator -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/Objects-normal/arm64/SimUITests.swiftmodule -framework XCTest -lXCTestSwiftSupport -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __entitlements -Xlinker /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/SimUITests.xctest-Simulated.xcent -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __ents_der -Xlinker /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/SimUITests.xctest-Simulated.xcent.der -Xlinker -no_adhoc_codesign -o /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/SimUITests-Runner.app/PlugIns/SimUITests.xctest/SimUITests
+
+CopySwiftLibs /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/SimUITests-Runner.app/PlugIns/SimUITests.xctest (in target 'SimUITests' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    builtin-swiftStdLibTool --copy --verbose --sign - --scan-executable /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/SimUITests-Runner.app/PlugIns/SimUITests.xctest/SimUITests --scan-folder /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/SimUITests-Runner.app/PlugIns/SimUITests.xctest/Frameworks --scan-folder /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/SimUITests-Runner.app/PlugIns/SimUITests.xctest/PlugIns --scan-folder /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/SimUITests-Runner.app/PlugIns/SimUITests.xctest/SystemExtensions --scan-folder /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/SimUITests-Runner.app/PlugIns/SimUITests.xctest/Extensions --platform iphonesimulator --toolchain /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/SimUITests-Runner.app/PlugIns/SimUITests.xctest/Frameworks --strip-bitcode --scan-executable /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libXCTestSwiftSupport.dylib --strip-bitcode-tool /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os
+
+ExtractAppIntentsMetadata (in target 'SimUITests' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --module-name SimUITests --sdk-root /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk --xcode-version 16F6 --platform-family iOS --deployment-target 15.0 --bundle-identifier com.zfy.simharness.uitests --output /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/SimUITests-Runner.app/PlugIns/SimUITests.xctest --target-triple arm64-apple-ios15.0-simulator --binary-file /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/SimUITests-Runner.app/PlugIns/SimUITests.xctest/SimUITests --dependency-file /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/Objects-normal/arm64/SimUITests_dependency_info.dat --stringsdata-file /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/Objects-normal/arm64/SimUITests.SwiftFileList --metadata-file-list /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/SimUITests.DependencyMetadataFileList --static-metadata-file-list /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/SimUITests.DependencyStaticMetadataFileList --swift-const-vals-list /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/Objects-normal/arm64/SimUITests.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
+2026-12-31 17:09:29.771 appintentsmetadataprocessor[15876:48771] Starting appintentsmetadataprocessor export
+2026-12-31 17:09:29.772 appintentsmetadataprocessor[15876:48771] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+
+AppIntentsSSUTraining (in target 'SimUITests' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsnltrainingprocessor --infoplist-path /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/SimUITests-Runner.app/PlugIns/SimUITests.xctest/Info.plist --temp-dir-path /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/ssu --bundle-id com.zfy.simharness.uitests --product-path /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/SimUITests-Runner.app/PlugIns/SimUITests.xctest --extracted-metadata-path /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/SimUITests-Runner.app/PlugIns/SimUITests.xctest/Metadata.appintents --metadata-file-list /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Intermediates.noindex/SimHarness.build/Debug-iphonesimulator/SimUITests.build/SimUITests.DependencyMetadataFileList --archive-ssu-assets
+2026-12-31 17:09:29.784 appintentsnltrainingprocessor[15877:48772] Parsing options for appintentsnltrainingprocessor
+2026-12-31 17:09:29.784 appintentsnltrainingprocessor[15877:48772] No AppShortcuts found - Skipping.
+
+MkDir /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/SimUITests-Runner.app (in target 'SimUITests' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    /bin/mkdir -p /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/SimUITests-Runner.app
+
+CopyAndPreserveArchs /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/SimUITests-Runner.app/SimUITests-Runner (in target 'SimUITests' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/lipo /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Xcode/Agents/XCTRunner.app/XCTRunner -output /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/SimUITests-Runner.app/SimUITests-Runner -extract arm64
+
+CopyPlistFile /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/SimUITests-Runner.app/Info.plist /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Xcode/Agents/XCTRunner.app/Info.plist (in target 'SimUITests' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    builtin-copyPlist --validate --convert xml1 --macro-expansion WRAPPEDPRODUCTNAME SimUITests-Runner --macro-expansion WRAPPEDPRODUCTBUNDLEIDENTIFIER com.zfy.simharness.uitests.xctrunner --macro-expansion TESTPRODUCTNAME SimUITests --macro-expansion TESTPRODUCTBUNDLEIDENTIFIER com.zfy.simharness.uitests --copy-value UIDeviceFamily /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/SimUITests-Runner.app/PlugIns/SimUITests.xctest/Info.plist --outdir /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/SimUITests-Runner.app -- /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Xcode/Agents/XCTRunner.app/Info.plist
+
+Copy /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/SimUITests-Runner.app/PkgInfo /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Xcode/Agents/XCTRunner.app/PkgInfo (in target 'SimUITests' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Xcode/Agents/XCTRunner.app/PkgInfo /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/SimUITests-Runner.app
+
+Copy /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/SimUITests-Runner.app/Frameworks/libXCTestSwiftSupport.dylib /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libXCTestSwiftSupport.dylib (in target 'SimUITests' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libXCTestSwiftSupport.dylib /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/SimUITests-Runner.app/Frameworks
+
+Copy /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/SimUITests-Runner.app/Frameworks/XCUnit.framework /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCUnit.framework (in target 'SimUITests' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCUnit.framework /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/SimUITests-Runner.app/Frameworks
+
+Copy /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/SimUITests-Runner.app/Frameworks/XCUIAutomation.framework /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/XCUIAutomation.framework (in target 'SimUITests' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/XCUIAutomation.framework /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/SimUITests-Runner.app/Frameworks
+
+Copy /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/SimUITests-Runner.app/Frameworks/XCTestSupport.framework /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTestSupport.framework (in target 'SimUITests' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTestSupport.framework /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/SimUITests-Runner.app/Frameworks
+
+Copy /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/SimUITests-Runner.app/Frameworks/XCTestCore.framework /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTestCore.framework (in target 'SimUITests' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTestCore.framework /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/SimUITests-Runner.app/Frameworks
+
+Copy /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/SimUITests-Runner.app/Frameworks/XCTest.framework /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/XCTest.framework (in target 'SimUITests' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/XCTest.framework /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/SimUITests-Runner.app/Frameworks
+
+Copy /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/SimUITests-Runner.app/Frameworks/XCTAutomationSupport.framework /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTAutomationSupport.framework (in target 'SimUITests' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTAutomationSupport.framework /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/SimUITests-Runner.app/Frameworks
+
+Copy /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/SimUITests-Runner.app/Frameworks/Testing.framework /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/Testing.framework (in target 'SimUITests' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/Testing.framework /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/SimUITests-Runner.app/Frameworks
+
+CodeSign /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/SimUITests-Runner.app/PlugIns/SimUITests.xctest (in target 'SimUITests' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --timestamp\=none --generate-entitlement-der /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/SimUITests-Runner.app/PlugIns/SimUITests.xctest
+
+CodeSign /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/SimUITests-Runner.app (in target 'SimUITests' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --timestamp\=none --generate-entitlement-der /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/SimUITests-Runner.app
+/Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/SimUITests-Runner.app: replacing existing signature
+
+RegisterExecutionPolicyException /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/SimUITests-Runner.app/PlugIns/SimUITests.xctest (in target 'SimUITests' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    builtin-RegisterExecutionPolicyException /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/SimUITests-Runner.app/PlugIns/SimUITests.xctest
+
+Touch /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/SimUITests-Runner.app/PlugIns/SimUITests.xctest (in target 'SimUITests' from project 'SimHarness')
+    cd /Users/runner/work/novel-reader/novel-reader/uitests
+    /usr/bin/touch -c /Users/runner/work/novel-reader/novel-reader/uitests/DerivedData/Build/Products/Debug-iphonesimulator/SimUITests-Runner.app/PlugIns/SimUITests.xctest
+
+2026-12-31 17:09:33.687884+0000 SimUITests-Runner[15899:49129] [UIKit App Config] `UIScene` lifecycle will soon be required. Failure to adopt will result in an assert in the future.
+2026-12-31 17:09:33.690424+0000 SimUITests-Runner[15899:49129] [Default] Running tests...
+2026-12-31 17:09:33.708045+0000 SimUITests-Runner[15899:49645] [General] Failed to send CA Event for app launch measurements for ca_event_type: 0 event_name: com.apple.app_launch_measurement.FirstFramePresentationMetric
+2026-12-31 17:09:33.751657+0000 SimUITests-Runner[15899:49656] [General] Failed to send CA Event for app launch measurements for ca_event_type: 1 event_name: com.apple.app_launch_measurement.ExtendedLaunchMetrics
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'All tests' started at 2026-12-31 17:09:37.141.
+Test Suite 'SimUITests.xctest' started at 2026-12-31 17:09:37.141.
+Test Suite 'MainFlowTests' started at 2026-12-31 17:09:37.142.
+Test Case '-[SimUITests.MainFlowTests testMainFlow]' started.
+    t =     0.00s Start Test at 2026-12-31 17:09:37.142
+    t =     0.23s Set Up
+STEP >>> 启动 App
+    t =     0.23s Open com.doubao.novelreader
+    t =     0.23s     Launch com.doubao.novelreader
+    t =     0.37s         Setting up automation session
+    t =     0.99s         Wait for com.doubao.novelreader to idle
+    t =     8.31s Added attachment named '01_书架'
+    t =     8.31s Waiting 15.0s for "小说阅读器" NavigationBar to exist
+    t =     9.35s     Checking `Expect predicate `existsNoRetry == 1` for object "小说阅读器" NavigationBar`
+    t =     9.35s         Checking existence of `"小说阅读器" NavigationBar`
+STEP >>> 书架已显示（导航栏「小说阅读器」）
+    t =     9.47s Added attachment named '02_书架_稳定'
+    t =     9.47s Checking existence of `"蛊真人" StaticText`
+    t =     9.48s Checking existence of `"蛊真人（插图版）" StaticText`
+STEP >>> 书架上《蛊真人》exists=true，《蛊真人（插图版）》exists=true
+    t =     9.51s Waiting 10.0s for "蛊真人" StaticText to exist
+    t =    10.57s     Checking `Expect predicate `existsNoRetry == 1` for object "蛊真人" StaticText`
+    t =    10.57s         Checking existence of `"蛊真人" StaticText`
+    t =    10.59s Tap "蛊真人" StaticText
+    t =    10.59s     Wait for com.doubao.novelreader to idle
+    t =    10.59s     Find the "蛊真人" StaticText
+    t =    10.60s     Check for interrupting elements affecting "蛊真人" StaticText
+    t =    10.62s     Synthesize event
+    t =    11.04s     Wait for com.doubao.novelreader to idle
+    t =    16.58s Added attachment named '03_正文_打开'
+    t =    16.58s Tap Application 'com.doubao.novelreader'[0.86, 0.55]
+    t =    16.58s     Wait for com.doubao.novelreader to idle
+    t =    16.58s     Find the Application 'com.doubao.novelreader'
+    t =    16.59s     Check for interrupting elements affecting "小说阅读器" Application
+    t =    16.60s     Synthesize event
+    t =    16.60s         Find the Application 'com.doubao.novelreader'
+    t =    16.60s         Find the Application 'com.doubao.novelreader'
+    t =    16.61s         Find the Application 'com.doubao.novelreader'
+    t =    16.91s     Wait for com.doubao.novelreader to idle
+    t =    19.04s Added attachment named '04_下一页_1'
+    t =    19.04s Tap Application 'com.doubao.novelreader'[0.86, 0.55]
+    t =    19.04s     Wait for com.doubao.novelreader to idle
+    t =    19.04s     Find the Application 'com.doubao.novelreader'
+    t =    19.05s     Check for interrupting elements affecting "小说阅读器" Application
+    t =    19.06s     Synthesize event
+    t =    19.06s         Find the Application 'com.doubao.novelreader'
+    t =    19.06s         Find the Application 'com.doubao.novelreader'
+    t =    19.07s         Find the Application 'com.doubao.novelreader'
+    t =    19.36s     Wait for com.doubao.novelreader to idle
+    t =    21.54s Added attachment named '04_下一页_2'
+    t =    21.54s Tap Application 'com.doubao.novelreader'[0.86, 0.55]
+    t =    21.54s     Wait for com.doubao.novelreader to idle
+    t =    21.54s     Find the Application 'com.doubao.novelreader'
+    t =    21.55s     Check for interrupting elements affecting "小说阅读器" Application
+    t =    21.56s     Synthesize event
+    t =    21.56s         Find the Application 'com.doubao.novelreader'
+    t =    21.56s         Find the Application 'com.doubao.novelreader'
+    t =    21.57s         Find the Application 'com.doubao.novelreader'
+    t =    21.85s     Wait for com.doubao.novelreader to idle
+    t =    24.01s Added attachment named '04_下一页_3'
+    t =    24.01s Tap Application 'com.doubao.novelreader'[0.14, 0.55]
+    t =    24.01s     Wait for com.doubao.novelreader to idle
+    t =    24.01s     Find the Application 'com.doubao.novelreader'
+    t =    24.02s     Check for interrupting elements affecting "小说阅读器" Application
+    t =    24.03s     Synthesize event
+    t =    24.03s         Find the Application 'com.doubao.novelreader'
+    t =    24.03s         Find the Application 'com.doubao.novelreader'
+    t =    24.04s         Find the Application 'com.doubao.novelreader'
+    t =    24.33s     Wait for com.doubao.novelreader to idle
+    t =    26.46s Added attachment named '05_上一页'
+    t =    26.46s Tap Application 'com.doubao.novelreader'[0.50, 0.50]
+    t =    26.46s     Wait for com.doubao.novelreader to idle
+    t =    26.46s     Find the Application 'com.doubao.novelreader'
+    t =    26.47s     Check for interrupting elements affecting "小说阅读器" Application
+    t =    26.48s     Synthesize event
+    t =    26.48s         Find the Application 'com.doubao.novelreader'
+    t =    26.48s         Find the Application 'com.doubao.novelreader'
+    t =    26.49s         Find the Application 'com.doubao.novelreader'
+    t =    26.78s     Wait for com.doubao.novelreader to idle
+    t =    27.89s Added attachment named '06_菜单栏'
+    t =    27.89s Checking existence of `"目录" Button`
+STEP >>> 菜单按钮「目录」exists=true
+    t =    27.90s Checking existence of `"朗读" Button`
+STEP >>> 菜单按钮「朗读」exists=true
+    t =    27.91s Checking existence of `"语音" Button`
+STEP >>> 菜单按钮「语音」exists=true
+    t =    27.92s Checking existence of `"‹ 返回" Button`
+STEP >>> 菜单按钮「‹ 返回」exists=true
+    t =    27.93s Checking existence of `"字号−" Button`
+STEP >>> 菜单按钮「字号−」exists=true
+    t =    27.94s Checking existence of `"字号＋" Button`
+STEP >>> 菜单按钮「字号＋」exists=true
+    t =    27.95s Checking existence of `"上一章" Button`
+STEP >>> 菜单按钮「上一章」exists=true
+    t =    27.96s Checking existence of `"下一章" Button`
+STEP >>> 菜单按钮「下一章」exists=true
+    t =    27.97s Checking existence of `"锁定" Button`
+STEP >>> 菜单按钮「锁定」exists=true
+    t =    27.98s Checking existence of `Button (First Match)`
+    t =    27.99s Checking existence of `Button (First Match)`
+    t =    28.01s Find the Button (First Match)
+STEP >>> 菜单按钮「背景·…」exists=true label=背景·白
+    t =    28.04s Waiting 5.0s for "目录" Button to exist
+    t =    29.09s     Checking `Expect predicate `existsNoRetry == 1` for object "目录" Button`
+    t =    29.10s         Checking existence of `"目录" Button`
+    t =    29.11s Tap "目录" Button
+    t =    29.11s     Wait for com.doubao.novelreader to idle
+    t =    29.11s     Find the "目录" Button
+    t =    29.12s     Check for interrupting elements affecting "目录" Button
+    t =    29.13s     Synthesize event
+    t =    29.42s     Wait for com.doubao.novelreader to idle
+    t =    32.91s Added attachment named '07_目录'
+    t =    32.92s Get number of matches for: Descendants matching type Cell
+    t =    63.94s Get number of matches for: <XCUIElementQuery: 0x600002129220> (retry 1)
+    t =    94.96s Get number of matches for: <XCUIElementQuery: 0x600002129220> (retry 2)
+/Users/runner/work/novel-reader/novel-reader/uitests/SimUITests/MainFlowTests.swift:123: error: -[SimUITests.MainFlowTests testMainFlow] : Failed to get matching snapshots: Timed out while evaluating UI query.
+    t =   125.34s Tear Down
+Test Case '-[SimUITests.MainFlowTests testMainFlow]' failed (125.589 seconds).
+Test Suite 'MainFlowTests' failed at 2026-12-31 17:11:42.731.
+	 Executed 1 test, with 1 failure (0 unexpected) in 125.589 (125.590) seconds
+Test Suite 'SimUITests.xctest' failed at 2026-12-31 17:11:42.732.
+	 Executed 1 test, with 1 failure (0 unexpected) in 125.589 (125.590) seconds
+Test Suite 'All tests' failed at 2026-12-31 17:11:42.732.
+	 Executed 1 test, with 1 failure (0 unexpected) in 125.589 (125.591) seconds
+2026-12-31 17:11:56.595 xcodebuild[15096:46562] [MT] IDETestOperationsObserverDebug: 146.741 elapsed -- Testing started completed.
+2026-12-31 17:11:56.595 xcodebuild[15096:46562] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-31 17:11:56.595 xcodebuild[15096:46562] [MT] IDETestOperationsObserverDebug: 146.741 sec, +146.741 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/runner/work/novel-reader/novel-reader/uitests/Result.xcresult
+
+Failing tests:
+	MainFlowTests.testMainFlow()
+
+** TEST FAILED **
+
+Testing started
