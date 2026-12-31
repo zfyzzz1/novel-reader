@@ -138,6 +138,21 @@ jobs:
           print('unique frames:', n)
           PY
           rm -rf artifacts/hostseq
+          python3 - <<'PY'
+          import json, os, shutil
+          src = 'artifacts/screens_xcui'
+          mf = os.path.join(src, 'manifest.json')
+          if os.path.exists(mf):
+              os.makedirs('artifacts/screens_named', exist_ok=True)
+              for g in json.load(open(mf)):
+                  for a in g.get('attachments', []):
+                      name = a.get('suggestedHumanReadableName', 'x').split('_0_')[0]
+                      s = os.path.join(src, a['exportedFileName'])
+                      if os.path.exists(s):
+                          shutil.copy(s, f'artifacts/screens_named/{name}.png')
+              print('named screenshots:', sorted(os.listdir('artifacts/screens_named')))
+          PY
+          rm -rf artifacts/screens_xcui
           ls -la artifacts artifacts/screens artifacts/hostseq_unique 2>/dev/null | head -40 || true
 
       - name: 6. 上传截图与日志

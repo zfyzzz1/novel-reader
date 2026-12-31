@@ -1,0 +1,71 @@
+[
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "BD30D531-63FB-4A97-80E2-70042A0E7076",
+        "deviceName" : "SimTest",
+        "exportedFileName" : "8466934E-B3EC-415D-8FD8-50BFED9ED1FC.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "05_上一页_0_F6741076-8105-4A2E-B5DF-06F678797127.png",
+        "timestamp" : 1798736580.342
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "BD30D531-63FB-4A97-80E2-70042A0E7076",
+        "deviceName" : "SimTest",
+        "exportedFileName" : "7D44E716-08EB-48B3-9B96-8A7554E414DA.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "04_下一页_3_0_74986BDE-757E-47B4-9917-D56BE2D11E43.png",
+        "timestamp" : 1798736577.899
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "BD30D531-63FB-4A97-80E2-70042A0E7076",
+        "deviceName" : "SimTest",
+        "exportedFileName" : "86AE5C8B-03E1-414B-9839-B8140E32C058.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "04_下一页_2_0_1E99F6AD-601D-404D-8831-8397D484A0C8.png",
+        "timestamp" : 1798736575.358
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "BD30D531-63FB-4A97-80E2-70042A0E7076",
+        "deviceName" : "SimTest",
+        "exportedFileName" : "6F9E4CA4-F09C-4B70-ABBB-06E07317743F.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "04_下一页_1_0_12BE7C5C-2343-4A7B-B95F-7ADD08295DB6.png",
+        "timestamp" : 1798736572.82
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "BD30D531-63FB-4A97-80E2-70042A0E7076",
+        "deviceName" : "SimTest",
+        "exportedFileName" : "6B01B663-AD83-499F-89C6-E2FC09A392AE.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "03_正文_打开_0_FC16C6CB-B417-4393-9F9C-198346F7209F.png",
+        "timestamp" : 1798736570.38
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "BD30D531-63FB-4A97-80E2-70042A0E7076",
+        "deviceName" : "SimTest",
+        "exportedFileName" : "C1ABE410-96DE-4D7F-A153-CA1455C5615D.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "02_书架_稳定_0_B872E9A9-C253-4306-8499-362639EFAF03.png",
+        "timestamp" : 1798736563.302
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "BD30D531-63FB-4A97-80E2-70042A0E7076",
+        "deviceName" : "SimTest",
+        "exportedFileName" : "F198B201-E5F2-4627-B46B-8BA8C0635E94.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "01_书架_0_AAFAE0FE-F6CD-4CAA-AF70-2B65CB1E176C.png",
+        "timestamp" : 1798736562.16
+      }
+    ],
+    "testIdentifier" : "MainFlowTests/testMainFlow()",
+    "testIdentifierURL" : "test://com.apple.xcode/SimHarness/SimUITests/MainFlowTests/testMainFlow"
+  }
+]
