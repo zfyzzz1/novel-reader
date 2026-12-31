@@ -1,0 +1,6 @@
+build_sim/
+artifacts/
+uitests/*.xcodeproj
+uitests/DerivedData/
+uitests/Result.xcresult/
+.DS_Store
